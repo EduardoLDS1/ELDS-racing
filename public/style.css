@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#202020;
+    overflow:hidden;
+}
+
+#game{
+    display:none;
+    margin:auto;
+    background:#2e8b57;
+    border:3px solid #fff;
+    border-radius:10px;
+}
+
+#menu{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:400px;
+    padding:40px;
+    background:#111;
+    border-radius:15px;
+    color:white;
+    text-align:center;
+    box-shadow:0 0 25px rgba(0,0,0,.5);
+}
+
+#menu h1{
+    margin-bottom:25px;
+    font-size:42px;
+}
+
+#playBtn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:#1abc9c;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+#playBtn:hover{
+    transform:scale(1.05);
+    background:#16a085;
+}
+
+#status{
+    margin-top:20px;
+    font-size:18px;
+}
+
+#winnerScreen{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.85);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+}
+
+#winnerText{
+    font-size:60px;
+    margin-bottom:30px;
+    text-align:center;
+}
+
+#again{
+    padding:18px 50px;
+    font-size:25px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#3498db;
+    color:white;
+}
+
+#again:hover{
+    background:#2980b9;
+}
